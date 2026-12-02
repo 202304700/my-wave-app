@@ -107,8 +107,8 @@ plt.title('【レベル別】AI波予測スコアの精度評価', fontsize=14, 
 plt.legend(fontsize=11, loc='upper left')
 plt.grid(True, linestyle=':', alpha=0.6)
 plt.tight_layout()
-plt.savefig('ai_vs_user_by_level.png', dpi=300)
-print("✅ 散布図を 'ai_vs_user_by_level.png' として保存しました。")
+plt.savefig('eval_scatter_online.png', dpi=300)
+print("✅ 散布図を 'eval_scatter_online.png' として保存しました。")
 
 # --------------------------------------------------
 # 5. グラフ②：学習済みモデル（.pkl）の特徴量重要度比較（4項目統合・正規化版）
